@@ -1,5 +1,4 @@
 [
-  "DOT seeks return of turboprops to Naia",
   "Netanyahu rival Eisenkot seeks 'wide' government, path to power uncertain",
   "Three Agents, One Memory: How a Proposal Pipeline Exposes the Shared-State Problem in Multi-Agent Systems",
   "A Field Guide to Getting Lost - by Rebecca Solnit | Derek Sivers",
@@ -998,5 +997,6 @@
   "Measuring a Singer's Range in the Browser: Pitch Detection Is the Easy Part",
   "Three Numbers a One-Person Business Gets Wrong in 2026: Net Deposit, Tax Set-Aside and Per-Order Margin",
   "‘A great year for oysters’: The best-value seafood to hook this Christmas",
-  "I tried to gaslight my security AI with a sneaky fake backup. Hindsight didn't buy it for a second."
+  "I tried to gaslight my security AI with a sneaky fake backup. Hindsight didn't buy it for a second.",
+  "CVE-2026-156241 Linksys Velop LN1100 JNAP Action run_central.sh BTRequestGetSmartConnectStatus os command injection"
 ]
