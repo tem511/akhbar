@@ -1,5 +1,4 @@
 [
-  "Video. Egypt: Seven dead, 125 injured in collision between two trains",
   "COP31 - Beko to Showcase Connected Appliances That Tackle Home Energy Use",
   "New JDD Research Paper Finds Few Atopic Dermatitis Topicals Treat Full Spectrum of Disease; Alphyn's Zabalafin Hydrogel Candidate Cited as Potential Multi-Target Option",
   "Same loop, same numbers, 13x slower. I only swapped two lines.",
@@ -998,5 +997,6 @@
   "After the Service Ends, the Domain Can Still Point Somewhere",
   "rupirate: A small web crawler for Rust with rupirate-crawler",
   "AIvalues: The AI political compass",
-  "Freelance devs: a 7-column spreadsheet that tells you which unpaid invoice to chase today"
+  "Freelance devs: a 7-column spreadsheet that tells you which unpaid invoice to chase today",
+  "How I run 13 small static sites from one Astro monorepo"
 ]
