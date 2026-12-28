@@ -1,5 +1,4 @@
 [
-  "Movie review: In Ebenezer, Johnny Depp does a bad impersonation of himself",
   "Azure AllocationFailed, SkuNotAvailable and quota errors: which is which, and which one a retry fixes",
   "FAA's nationwide ground stop not 'another 9/11,' federal officials say",
   "‘5 things I stopped doing as a cardiologist to keep my heart healthy’",
@@ -998,5 +997,6 @@
   "MAGH Shareholder Alert: February 2, 2027 Lead Plaintiff Deadline in Magnitude International Limited Securities Class Action - Contact Levi & Korsinsky",
   "Cricket-Bedingham's unbeaten 173 powers South Africa to 267-run lead over England",
   "NY marijuana merchants want hundreds of local towns to reconsider their weed bans",
-  "A timeout is not proof that an order failed: a tiny evidence-review exercise"
+  "A timeout is not proof that an order failed: a tiny evidence-review exercise",
+  "OpenTelemetry head sampling: setting parentbased_traceidratio"
 ]
